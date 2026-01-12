@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Centro de Transacciones</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        :root {
+            --primary: #2c3e50;
+            --accent: #3498db;
+            --bg: #f4f7f6;
+        }
+        body { 
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; 
+            background-color: var(--bg); 
+            margin: 0; 
+            padding: 20px; 
+            display: flex; 
+            flex-direction: column; 
+            align-items: center; 
+        }
+        header { text-align: center; margin-bottom: 30px; }
+        header h1 { color: var(--primary); margin: 5px 0; font-size: 24px; }
+        header p { color: #666; font-size: 14px; }
+
+        .grid-container { 
+            display: grid; 
+            grid-template-columns: repeat(2, 1fr); 
+            gap: 15px; 
+            width: 100%; 
+            max-width: 400px; 
+        }
+        
+        .modulo { 
+            background: white; 
+            border-radius: 20px; 
+            padding: 25px 10px;
+            text-decoration: none; 
+            display: flex; 
+            flex-direction: column; 
+            align-items: center; 
+            justify-content: center;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+            transition: all 0.3s ease;
+            border: 1px solid #eee;
+        }
+
+        .modulo:active { transform: scale(0.92); background: #f0f0f0; }
+
+        .modulo i { font-size: 35px; margin-bottom: 12px; color: var(--accent); }
+        .modulo span { font-size: 13px; font-weight: 600; color: var(--primary); text-align: center; text-transform: uppercase; letter-spacing: 0.5px; }
+
+        /* Estilo para el botón deshabilitado */
+        .disabled { opacity: 0.6; grayscale(1); pointer-events: none; }
+        .disabled i { color: #95a5a6; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <i class="fa-solid fa-circle-check" style="font-size: 40px; color: #27ae60;"></i>
+        <h1>Centro de Transacciones</h1>
+        <p>Procesos de Venta</p>
+    </header>
+
+    <div class="grid-container">
+        <a href="https://script.google.com/macros/s/AKfycbyKXTT5KonGUszrRtNWBAmEVmN96Btpg8xQTAhbcRVgQwUdcxH4CVN_tLmX_XBOaMSX/exec?p=ventas" class="modulo">
+            <i class="fa-solid fa-cart-shopping"></i>
+            <span>Ventas</span>
+        </a>
+
+        <a href="https://script.google.com/macros/s/AKfycbyKXTT5KonGUszrRtNWBAmEVmN96Btpg8xQTAhbcRVgQwUdcxH4CVN_tLmX_XBOaMSX/exec?p=pagos" class="modulo">
+            <i class="fa-solid fa-money-bill-trend-up"></i>
+            <span>Abonos</span>
+        </a>
+
+        <a href="https://script.google.com/macros/s/AKfycbyKXTT5KonGUszrRtNWBAmEVmN96Btpg8xQTAhbcRVgQwUdcxH4CVN_tLmX_XBOaMSX/exec?p=comprobante" class="modulo">
+            <i class="fa-solid fa-file-arrow-up"></i>
+            <span>Comprobante</span>
+        </a>
+
+        <a href="https://script.google.com/macros/s/AKfycbyKXTT5KonGUszrRtNWBAmEVmN96Btpg8xQTAhbcRVgQwUdcxH4CVN_tLmX_XBOaMSX/exec?p=reimprimir" class="modulo">
+            <i class="fa-solid fa-print"></i>
+            <span>Tickets</span>
+        </a>
+
+        <a href="#" class="modulo disabled">
+            <i class="fa-solid fa-file-signature"></i>
+            <span>Contratos</span>
+            <small style="font-size: 8px; color: #e74c3c;">PRÓXIMAMENTE</small>
+        </a>
+    </div>
+
+</body>
+</html>
